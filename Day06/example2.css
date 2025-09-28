@@ -1,0 +1,27 @@
+*{
+    margin : 0px;
+    padding : 0px;
+    box-sizing: border-box;
+}
+
+body{
+    display : flex;
+    justify-content : center;
+    align-items : center;
+    height : 100vh; 
+}
+
+.container{
+    height : 200px;
+    width : 200px;
+    /* background-color: orange; */
+                 /*offset of x, offset of y,blur radius,spread radius,color */
+    /* box-shadow : 20px 20px 10px 30px blue; */
+    /* box-shadow : inset 10px 10px blue; */
+    /* background-color: Yellow;
+    border-radius: 50%;
+    box-shadow : 0px 0px 10px 10px red; */
+    background-color: aqua;
+    overflow : scroll;
+
+}

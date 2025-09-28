@@ -1,0 +1,35 @@
+*{
+    padding : 0px;
+    margin : 0px;
+}
+
+#outer{
+    background-color: black;
+    height : 100rem;
+    width : 100rem;
+    position : sticky;
+}
+
+#rectangle{
+    background-color: white;
+    height  : 60vh;
+    width : 50vw;
+    display : inline-block;
+    position : sticky;
+    top : 100px;
+    left : 370px;
+    border : 2px solid black;
+    border-radius: 30px;
+}
+
+#circle{  
+    background-color: red;
+    height : 20rem;
+    width : 20rem;
+    border-radius: 200px;
+    position : relative;
+    left : 220px;
+    top : 50px;
+}
+
+

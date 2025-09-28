@@ -1,0 +1,31 @@
+h1{
+    background-color: orange;
+    height : 300px;
+    width : 300px;
+
+    /* border-width: 5px;
+    border-style : solid;
+    border-color: green; */
+
+    /* border : 5px solid green; */
+    border-top: 5px solid grey;
+    border-right : 5px solid black;
+    border-bottom : 5px solid brown;
+    /* padding content ko space dene ke liye hota h */
+    /* padding-left: 40px; */
+    padding: 10px 20px 30px 40px;   /*Same we can do for margin*/
+    margin : 10px;
+    border-radius: 20px;
+}
+
+h2{
+    background-color: pink;
+    border : solid blue
+}
+
+p{
+    border : 5px blue solid;
+    padding : 20px;
+    background-color: aquamarine;
+    margin : 15px
+}

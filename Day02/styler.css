@@ -1,0 +1,33 @@
+/* *{
+    margin : 0px;
+    padding : 0px;
+} */
+h1{
+    background-color: aqua;
+    height : 300px;
+    width : 300px;
+    /* display : inline to make block level element to inline */
+    /* display : inline-block; */
+    border : 10px solid orange;
+    padding : 20px;
+    box-sizing: content-box;
+}
+span{
+    /* background-color: pink; */
+    padding-left : 20px;  /* for inline elements padding and margin work for horizontal direction */
+    padding-right : 20px;
+    margin-left : 20px;
+    background-color: pink;
+    /* display : block    To convert inline element to block level */
+}
+
+h2{
+    background-color: brown;
+    /* display : inline; */
+    /* display : inline-block; */
+    height : 200px;
+    width : 300px;
+    border : 10px solid orange;
+    padding : 20px;
+    box-sizing: border-box;
+}

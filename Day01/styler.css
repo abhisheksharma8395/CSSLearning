@@ -1,0 +1,104 @@
+/* index.html */
+
+/* Tag Element Selector*/
+/*h1{
+    background-color: pink;
+}
+ul{
+    background-color: aquamarine;
+}
+h2{
+    background-color: blue;
+}*/
+
+
+/* id base selection # based selection  */
+
+/* #first{
+    background-color: blue;
+}
+
+#second{
+    background-color: pink;
+} */
+
+
+/* class based selection */
+
+/* .third{
+    background-color: orange;
+}
+
+.fourth{
+    background-color: blueviolet;
+} */
+
+
+/* group based selection */
+
+/* h1,.fourth,#first{
+    background-color: rgba(108, 155, 216, 0.669);
+} */
+
+/* h2{
+    background-color: hsl(100, 50%, 50%,0.6);
+}
+
+h1{
+    background-color: #DDC3C3;
+} */
+
+
+/* font */
+/* h1{
+    font-size : 90px;
+}
+
+ul{
+    font-size: 20px;
+} */
+
+/* li{
+    font-size : 1em;
+} */
+
+/* html{
+    font-size : 40px;
+} */
+
+/* h2{
+    font-size: 3rem;
+} */
+
+/* h2{
+    font-size : 2vw
+} */
+
+/* li{
+    font-size : 5vh 
+    font-size: 50%;
+} */
+
+h2{
+    font-family: 'Gill Sans', 'Gill Sans MT', 'Calibri', 'Trebuchet MS', sans-serif;
+    font-weight: 100;
+    font-style: italic;
+}
+
+h1{
+    font-family: "Bitcount Ink", system-ui;
+  font-optical-sizing: auto;
+  font-weight: 900;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "CRSV" 0.5,
+    "ELSH" 0,
+    "ELXP" 0,
+    "SZP1" 0,
+    "SZP2" 0,
+    "XPN1" 0,
+    "XPN2" 0,
+    "YPN1" 0,
+    "YPN2" 0;
+}
